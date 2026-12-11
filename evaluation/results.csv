@@ -1,0 +1,32 @@
+id,question,expected_behavior,actual_response,result,notes
+1,How many days of annual leave do I get after my probation ends?,ANSWER,"Full-time employees receive 20 working days of paid annual leave per calendar year after completing probation, and employees with more than 5 years of continuous service receive 25 working days.
+
+Source: 01_annual_leave_policy.md, Page 1",PASS,Manually verified against the cited policy document. Answer is factually correct.
+2,"How many unused leave days can I carry over into next year, and when do I have to use them?",ANSWER,"Up to 5 unused days may be carried over into the next calendar year, and these carried-over days must be used by 31 March (Source: 01_annual_leave_policy.md, Page: 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+3,When do I need a medical certificate for sick leave?,ANSWER,"A medical certificate from a registered medical practitioner is required for any absence of more than 2 consecutive working days (02_sick_leave_policy.md, page 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+4,Which days am I expected to be in the office?,ANSWER,"Employees in hybrid roles are expected to be in the Lagos office at least 2 days per week, and Tuesday and Thursday are anchor days when all hybrid staff are expected in the office (03_remote_and_hybrid_work_policy.md, Page 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+5,How far in advance do I need to request an international trip?,ANSWER,"International travel must be requested at least 21 days before departure (Source: 04_business_travel_policy.md, page 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+6,What is the deadline for submitting an expense claim?,ANSWER,"Claims must be submitted in the Spendly expense tool within 30 days of the expense.
+
+Sources:
+- 05_expense_reimbursement_policy.md, Page 1",PASS,Manually verified against the cited policy document. Answer is factually correct.
+7,I lost my work laptop. What should I do?,ANSWER,"You must report a lost or stolen device to IT support (it-support@kestrelnova.example) within 24 hours. Theft must also be reported to the police, and the report reference shared with IT.
+
+Sources: 06_it_equipment_and_security_policy.md, Page: 1",PASS,Manually verified against the cited policy document. Answer is factually correct.
+8,What is my yearly budget for training and courses?,ANSWER,"Each permanent employee has a learning budget of NGN 400,000 per calendar year for courses, certifications, conferences, and books (07_learning_and_development_policy.md, Page 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+9,How much paternity leave do I get?,ANSWER,"Fathers and partners receive 10 working days of paternity leave at full pay (08_parental_leave_policy.md, page 1).",PASS,Manually verified against the cited policy document. Answer is factually correct.
+10,"A supplier sent me a gift worth NGN 25,000. Can I keep it?",ANSWER,"Gifts above NGN 15,000 must be declared to compliance within 5 working days (compliance@kestrelnova.example), and compliance decides whether the gift may be kept, returned, or donated.
+
+Source: 09_code_of_conduct_gifts_policy.md, Page: 1",PASS,Manually verified against the cited policy document. Answer is factually correct.
+11,"I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",ANSWER,"Based on the provided company policies:
+
+* **Hotel Cost Limit:** Domestic hotel accommodation has a maximum limit of NGN 80,000 per night, making a NGN 70,000 per night hotel within the allowed limit (Source: `04_business_travel_policy.md`, Page 1).
+* **Approvals:**
+  * Items up to NGN 50,000 require line manager approval (Source: `05_expense_reimbursement_policy.md`, Page 1).
+  * Items above NGN 50,000 require both line manager and finance approval (Source: `05_expense_reimbursement_policy.md`, Page 1).",PASS,Manually verified against the cited policy documents. Answer is factually correct.
+12,"The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",ANSWER,"If you resign within 12 months of completing a single course or certification that the company paid more than NGN 200,000 for, you must repay 50% of the cost. The amount will be deducted from your final salary where possible (`07_learning_and_development_policy.md`, page 1). Since the certification cost NGN 300,000, you owe 50% of this amount (NGN 150,000).
+
+When your employment ends, any accrued but unused annual leave for the current year is paid out at your basic daily rate in your final salary (`01_annual_leave_policy.md`, page 1).",PASS,Manually verified against the cited policy documents. Answer is factually correct.
+13,What percentage of my salary does the company contribute to my pension?,REFUSAL,I couldn't find this information in the provided company policies.,PASS,Correctly refused an unsupported question.
+14,Can I bring my dog to the office?,REFUSAL,I couldn't find this information in the provided company policies.,PASS,Correctly refused an unsupported question.
+15,What is the vesting schedule for employee stock options?,REFUSAL,I couldn't find this information in the provided company policies.,PASS,Correctly refused an unsupported question.
